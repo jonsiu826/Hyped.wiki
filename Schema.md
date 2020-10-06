@@ -11,15 +11,19 @@
 
 
 # Product
-| column name  | data type | details                   |   |   |
-|--------------|-----------|---------------------------|---|---|
-| id           | integer   | not null, indexed, unique |   |   |
-| product_name | string    | not null, indexed, unique |   |   |
-| seller_id    | integer   | not null                  |   |   |
-| image_url    | string    | not null                  |   |   |
-| description  | text      | not null                  |   |   |
-| created_at   | datetime  | not null                  |   |   |
-| updated_at   | datetime  | not null                  |   |   |
+| column name | data type | details                   |   |   |
+|-------------|-----------|---------------------------|---|---|
+| id          | integer   | not null, indexed, unique |   |   |
+| name        | string    | not null, indexed, unique |   |   |
+| seller_id   | integer   | not null                  |   |   |
+| price       | integer   | not null                  |   |   |
+| description | text      | not null                  |   |   |
+| size        | float     | not null                  |   |   |
+| brand       | string    | not null                  |   |   |
+| colorway    | string    | not null                  |   |   |
+| image_url   | string    | not null                  |   |   |
+| create_at   | datetime  | not null                  |   |   |
+| update_at   | datetime  | not null                  |   |   |
 
 
 # Shopping Cart

@@ -8,3 +8,15 @@
 | session_token   | string    | not null, indexed, unique |   |   |
 | created_at      | datetime  | not null                  |   |   |
 | updated_at      | datetime  | not null                  |   |   |
+
+
+# Product
+| column name  | data type | details                   |   |   |
+|--------------|-----------|---------------------------|---|---|
+| id           | integer   | not null, indexed, unique |   |   |
+| product_name | string    | not null, indexed, unique |   |   |
+| seller_id    | integer   | not null                  |   |   |
+| image_url    | string    | not null                  |   |   |
+| description  | text      | not null                  |   |   |
+| created_at   | datetime  | not null                  |   |   |
+| updated_at   | datetime  | not null                  |   |   |

@@ -20,3 +20,13 @@
 | description  | text      | not null                  |   |   |
 | created_at   | datetime  | not null                  |   |   |
 | updated_at   | datetime  | not null                  |   |   |
+
+
+# Shopping Cart
+| column name | data type | details                   |   |   |
+|-------------|-----------|---------------------------|---|---|
+| id          | integer   | not null, indexed, unique |   |   |
+| user_id     | string    | not null, indexed, unique |   |   |
+| product_id  | integer   | not null                  |   |   |
+| created_at  | datetime  | not null                  |   |   |
+| updated_at  | datetime  | not null                  |   |   |

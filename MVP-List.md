@@ -8,7 +8,7 @@ My fullstack project will be a clone of Goat. It will be a website for streetwea
    * Users can use a demo login to try the site
    * Users can't use certain features without logging in (adding to shopping cart)
 # 3. Discover Tab
-   * Upon visiting the website, users will be greeted with the newest and most popular releases of clothing/shoes
+   * Users will be greeted with the newest and most popular releases of clothing/shoes
    * Products will be clickable and user will be redirected to the specific clothing page with description
 # 4. Searching 
    * Users will be able to search for clothings and shoes by name 

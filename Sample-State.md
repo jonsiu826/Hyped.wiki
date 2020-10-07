@@ -13,7 +13,7 @@ entities: {
         main_color: "Black",
         designer: "Tinker Hatfield"
         description: "The Air Jordan 13 Retro ‘Lucky Green’ makes use of a familiar design that calls to
-        mind Ray Allen’s coveted Air ‘Three-Point Record’ PE from 2011.",  
+        mind Ray Allen coveted Air Three-Point Record PE from 2011.",  
       },
     2: {
         id: 2,
@@ -27,7 +27,7 @@ entities: {
         main_color: "Multi-Color",
         designer: "Peter Moore"
         description: "Inspired by Japan’s capital city, the Air Jordan 1 Retro High ‘Tokyo Bio Hack’ features color blocking that 
- recalls Undefeated’s Nike Dunk High NL collaboration from 2005.",  
+ recalls Undefeateds Nike Dunk High NL collaboration from 2005.",  
       },
     },
      users: {

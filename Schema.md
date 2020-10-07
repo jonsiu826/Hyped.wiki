@@ -25,7 +25,7 @@
 | category          | string      | not null                    |
 | type/silhouette   | string      | not null                    |
 | main_color        | string      | not null                    |
-| price             | integer     | not null                    |
+| designer          | string      | not null                    |
 | size              | float       | not null                    |
 | create_at         | datetime    | not null                    |
 | update_at         | datetime    | not null                    |

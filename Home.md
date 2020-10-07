@@ -8,4 +8,4 @@ FullStackLive
 * [Schema](https://github.com/jonsiu826/fullstack_project/wiki/Schema/_edit)
 * Sample State
 * Frontend routes and components
-* Backend routes*
+* Backend routes

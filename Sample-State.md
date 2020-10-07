@@ -27,7 +27,7 @@ entities: {
         main_color: "Multi-Color",
         designer: "Peter Moore"
         description: "Inspired by Japan’s capital city, the Air Jordan 1 Retro High ‘Tokyo Bio Hack’ features color blocking that 
- recalls Undefeateds Nike Dunk High NL collaboration from 2005.",  
+        recalls Undefeateds Nike Dunk High NL collaboration from 2005.",  
       },
     },
      users: {

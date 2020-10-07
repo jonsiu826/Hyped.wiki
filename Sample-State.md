@@ -9,7 +9,7 @@ entities: {
         colorway: "Black/Metallic Gold",
         technology: "Air", 
         category: "Lifestyle"
-        type/silhouette: "Air Jordan 6",
+        silhouette: "Air Jordan 6",
         main_color: "Black",
         designer: "Tinker Hatfield"
         description: "The Air Jordan 13 Retro ‘Lucky Green’ makes use of a familiar design that calls to
@@ -23,7 +23,7 @@ entities: {
         colorway: "Baroque Brown/Brown/Black/Laser Orange",
         technology: "Air", 
         category: "Lifestyle"
-        type/silhouette: "Air Jordan 1",
+        silhouette: "Air Jordan 1",
         main_color: "Multi-Color",
         designer: "Peter Moore"
         description: "Inspired by Japan’s capital city, the Air Jordan 1 Retro High ‘Tokyo Bio Hack’ features color blocking that 

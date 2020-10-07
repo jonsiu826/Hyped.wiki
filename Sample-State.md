@@ -58,11 +58,11 @@ entities: {
     },
     shoppingCart: {
       1: {
-        user_id: 2,
+        user_id: 25,
         product_id: 1,
       },
       2: {
-         user_id: 25,
+         user_id: 11,
         product_id: 2,
       },
     }

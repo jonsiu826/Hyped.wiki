@@ -32,6 +32,19 @@
 * seller_id references users
 * index on name, unique: true
 
+# Listings
+| column name | data type |          details          |
+|-------------|-----------|:-------------------------:|
+| id          | integer   | not null, indexed, unique |
+| product_id  | string    | not null, indexed, unique |
+| seller_id   | integer   | not null                  |
+| price       | integer   | not null                  |
+| size        | float     | not null                  |
+| create_at   | datetime  | not null                  |
+| update_at   | datetime  | not null                  |
+
+
+
 # Shopping Cart
 | column name | data type | details                   |   
 |-------------|-----------|---------------------------|

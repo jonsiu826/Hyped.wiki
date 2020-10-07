@@ -1,6 +1,6 @@
 {
   entities: {
-    chirps: {
+    products: {
       1: {
         id: 1,
         body: "bluebirds like blueberries",

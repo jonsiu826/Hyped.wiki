@@ -6,6 +6,6 @@ FullStackLive
 
 * [MVP List](https://github.com/jonsiu826/fullstack_project/wiki/MVP-List)
 * [Schema](https://github.com/jonsiu826/fullstack_project/wiki/Schema/_edit)
-* Sample State
+* [Sample State](https://github.com/jonsiu826/fullstack_project/wiki/Sample-State)
 * Frontend routes and components
 * Backend routes

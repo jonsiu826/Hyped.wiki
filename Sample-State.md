@@ -59,16 +59,12 @@ entities: {
     shoppingCart: {
       1: {
         user_id: 2,
-        product_id: 8,
+        product_id: 1,
       },
       2: {
-         user_id: 3,
-        product_id: 4,
+         user_id: 25,
+        product_id: 2,
       },
-      3: {
-         user_id: 13,
-        product_id: 12,
-      }
     }
   },
   ui: {
@@ -77,6 +73,6 @@ entities: {
   errors: {
     login: ["Incorrect username/password combination. Please try again."]
   },
-  session: { currentUserId: 7 }
+  session: { currentUserId: 2 }
  }
 }

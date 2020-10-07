@@ -18,7 +18,7 @@ My fullstack project will be a clone of Goat. It will be a website for streetwea
 ### 5. Adding to Shopping Cart **(10/22/20, 2 days)**
    * Users will be able to add items to a shopping cart
    * Users will be able to add payment info
-### 6. Production README (10/23/2020, 0.5days)
+### 6. Production README (10/22/2020, 0.5days)
 ### 7. Hosting on Heroku (10/23/2020, 0.5days)
    
 

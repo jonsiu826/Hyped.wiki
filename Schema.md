@@ -24,14 +24,12 @@
 | technology        | string      | not null                    | 
 | category          | string      | not null                    |
 | type/silhouette   | string      | not null                    |
-| seller_id         | integer     | not null                    |
 | main_color        | string      | not null                    |
 | price             | integer     | not null                    |
 | size              | float       | not null                    |
 | create_at         | datetime    | not null                    |
 | update_at         | datetime    | not null                    |
 
-* seller_id references users
 * index on name, unique: true
 
 # `listings`

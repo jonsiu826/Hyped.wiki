@@ -39,6 +39,7 @@
 | product_id    | string      | not null, indexed, unique |
 | price         | integer     | not null                  |
 | size          | float       | not null                  |
+| condition     | string      | not null                  |
 | create_at     | datetime    | not null                  |
 | update_at     | datetime    | not null                  |
 

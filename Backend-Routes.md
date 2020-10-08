@@ -17,6 +17,6 @@ reviews
    GET /api/products/:product_id/reviews - retrieves - get reviews for a specific product 
 
 tags 
-   GET /api/products/tags - returns products for selected tags
+   GET /api/products/tags/{tags.category} - returns products for selected tags
 
    

@@ -9,11 +9,12 @@ entities: {
         colorway: "Black/Metallic Gold",
         technology: "Air", 
         category: "Lifestyle"
-        silhouette: "Air Jordan 6",
+        silhouette: "Air Jordan 13",
         main_color: "Black",
         designer: "Tinker Hatfield"
         description: "The Air Jordan 13 Retro ‘Lucky Green’ makes use of a familiar design that calls to
         mind Ray Allen coveted Air Three-Point Record PE from 2011.",  
+        image_url: "hegotgame.img"
       },
     2: {
         id: 2,
@@ -26,8 +27,9 @@ entities: {
         silhouette: "Air Jordan 1",
         main_color: "Multi-Color",
         designer: "Peter Moore"
-        description: "Inspired by Japan’s capital city, the Air Jordan 1 Retro High ‘Tokyo Bio Hack’ features color blocking that 
-        recalls Undefeateds Nike Dunk High NL collaboration from 2005.",  
+        description: "Inspired by Japan’s capital city, the Air Jordan 1 Retro High ‘Tokyo Bio Hack’ features color 
+        blocking that recalls Undefeateds Nike Dunk High NL collaboration from 2005.",  
+        image_url: "midrangemaxed.jpg"
       },
     },
      users: {
@@ -39,30 +41,48 @@ entities: {
         id: 25,
         username: "sliponvans4lyfe"
       },
-    listings: {
+    reviews: {
       3: {
         id: 3,
         product_id: 1,
-        price: 450,
-        size: 8.5,
-        condition: "Used"     
+        user_id: 11,
+        ratings: 8,
+        description: "Rocked these for a pickup game, gave me a +5 to my jumpshot rating"     
       },
       8: {
         id: 8,
         product_id: 2,
-        price: 300,
-        size: 9.5,
-        condition: "New"     
+        user_id: 25,
+        rating: 3,
+        description: "Shoes came with a giant crease on the left shoe, so much for DS"     
       },
    
     },
-    shoppingCart: {
-      1: {
-        user_id: 25,
+    tags: {
+      30: {
+        id: 30,
+        category: "Life Style",
+        silhouette: "Air Jordan 1",
+        main_color: "black",
+        brand: "Air Jordan",
+      },
+      21: {
+        id: 21,
+        category: "Life Style",
+        silhouette: "Air Jordan 13",
+        main_color: "multi-color",
+        brand: "Air Jordan",
+      },
+    }
+   taggings: {
+      10: {
+        id: 10,
+        tag_id: 30,
         product_id: 1,
       },
-      2: {
-         user_id: 11,
+      13: {
+        id: 13,
+        tag_id: 21,
         product_id: 2,
       },
     }
@@ -72,6 +92,7 @@ entities: {
   },
   errors: {
     login: ["Incorrect username/password combination. Please try again."]
+    purchase: ["Item is not available for purchase. Please view our other selections."]
   },
   session: { currentUserId: 2 }
  }

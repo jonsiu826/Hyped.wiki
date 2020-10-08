@@ -37,7 +37,7 @@
 |---------------|-----------|:-------------------------:|
 | `id`          | integer   | not null, indexed, unique |
 | `description` | text      | not null                  |
-| `ratings`     | integer   | not null                  |
+| `rating`     | integer   | not null                  |
 | `user_id`     | integer   | not null, indexed, unique |
 | `product_id`  | integer   | not null, indexed, unique |
 | `create_at`   | datetime  | not null                  |

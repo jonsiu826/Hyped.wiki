@@ -46,7 +46,7 @@ entities: {
         id: 3,
         product_id: 1,
         user_id: 11,
-        ratings: 8,
+        rating: 8,
         description: "Rocked these for a pickup game, gave me a +5 to my jumpshot rating"     
       },
       8: {

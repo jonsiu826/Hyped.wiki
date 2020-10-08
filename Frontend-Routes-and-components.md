@@ -12,9 +12,7 @@
 * /product
    * ProductIndex
       * ProductIndexItem
-
-* /review
-   * ReviewFrom
+ (reviews will be rendered by ProductIndexItem by passing info through props)
 
 * /search
    * SearchForm

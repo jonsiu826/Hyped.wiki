@@ -67,5 +67,5 @@
 | `update_at`   | datetime  | not null                  | 
 
 * `tag_id references users`
-* `product_id references product`
+* `product_id references products`
 * `index on [:tag_id, :product_id], unique: true`

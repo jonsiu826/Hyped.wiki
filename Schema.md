@@ -51,6 +51,7 @@
 | column name   | data type |          details          |
 |---------------|-----------|:-------------------------:|
 | `id`          | integer   | not null, indexed, unique |
+| `brand`       | string    | not null                  |
 | `category`    | string    | not null                  |
 | `silhouette`  | string    | not null                  |
 | `main_color`  | string    | not null                  |

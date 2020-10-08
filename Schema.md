@@ -58,13 +58,13 @@
 | `update_at`   | datetime  | not null                  |
 
 # `taggings`
-| column name | data type |          details          |
-|-------------|-----------|:-------------------------:|
-| id          | integer   | not null, indexed, unique |
-| tag_id      | integer   | not null, indexed, unique |
-| product_id  | integer   | not null, indexed, unique |
-| create_at   | datetime  | not null                  |
-| update_at   | datetime  | not null                  | 
+| column name   | data type |          details          |
+|---------------|-----------|:-------------------------:|
+| `id`          | integer   | not null, indexed, unique |
+| `tag_id`      | integer   | not null, indexed, unique |
+| `product_id`  | integer   | not null, indexed, unique |
+| `create_at`   | datetime  | not null                  |
+| `update_at`   | datetime  | not null                  | 
 
 * `tag_id references users`
 * `product_id references product`

@@ -30,7 +30,7 @@
 | `create_at`         | datetime    | not null                    |
 | `update_at`         | datetime    | not null                    |
 
-`* index on name, unique: true`
+* `index on name, unique: true`
 
 # `reviews`
 | column name   | data type |          details          |
@@ -38,12 +38,14 @@
 | `id`          | integer   | not null, indexed, unique |
 | `description` | text      | not null                  |
 | `ratings`     | integer   | not null                  |
-| `user_id`     | integer   | not null                  |
-| `product_id`  | integer   | not null                  |
+| `user_id`     | integer   | not null, indexed, unique |
+| `product_id`  | integer   | not null, indexed, unique |
 | `create_at`   | datetime  | not null                  |
 | `update_at`   | datetime  | not null                  |
 
-* product_id references products
+* `user_id references users`
+* `product_id references product`
+* `index on [:user_id, :product_id], unique: true`
 
 # `tags`
 | column name   | data type |          details          |
@@ -55,8 +57,6 @@
 | `create_at`   | datetime  | not null                  |
 | `update_at`   | datetime  | not null                  |
 
-
-
 # `taggings`
 | column name | data type |          details          |
 |-------------|-----------|:-------------------------:|
@@ -66,6 +66,6 @@
 | create_at   | datetime  | not null                  |
 | update_at   | datetime  | not null                  | 
 
-`* tag_id references users`
-`* product_id references product`
-`* index on [:tag_id, :product_id], unique: true`
+* `tag_id references users`
+* `product_id references product`
+* `index on [:tag_id, :product_id], unique: true`

@@ -38,6 +38,7 @@
 | `id`          | integer   | not null, indexed, unique |
 | `description` | text      | not null                  |
 | `ratings`     | integer   | not null                  |
+| `user_id`     | integer   | not null                  |
 | `product_id`  | integer   | not null                  |
 | `create_at`   | datetime  | not null                  |
 | `update_at`   | datetime  | not null                  |
@@ -45,8 +46,8 @@
 * product_id references products
 
 # `tags`
-| column name | data type |          details          |
-|-------------|-----------|:-------------------------:|
+| column name   | data type |          details          |
+|---------------|-----------|:-------------------------:|
 | `id`          | integer   | not null, indexed, unique |
 | `category`    | string    | not null                  |
 | `silhouette`  | string    | not null                  |

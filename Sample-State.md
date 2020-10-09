@@ -83,6 +83,7 @@ entities: {
   },
   ui: {
     loading: true/false
+    modal for sidebar
   },
   errors: {
     login: ["Incorrect username/password combination. Please try again."]

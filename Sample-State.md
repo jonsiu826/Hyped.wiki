@@ -61,11 +61,11 @@ entities: {
     tags: {
       30: {
         id: 30,
-        category: "Multi-Color",
+        name: "Multi-Color",
       },
       21: {
         id: 21,
-        category: "Air Jordan",
+        name: "Air Jordan",
       },
     }
    taggings: {

@@ -10,8 +10,9 @@
    * SessionForm
 
 * /product/:id
-      * ProductIndexItem
- (reviews will be rendered by ProductIndexItem by passing info through props)
+      * ProductShow
+ (reviews will be rendered by ProductShow by passing info through props)
 
 * /search
-   * SearchForm
+   * SearchIndex
+      *SearchIndexItem 

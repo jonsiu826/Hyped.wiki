@@ -1,7 +1,7 @@
 ### HTML
 * `GET / StaticPagesController#root`
 
-**users**
+**`users`**
    * `POST /api/users - sign up`
 
 **session**

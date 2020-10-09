@@ -1,17 +1,17 @@
-# HTML
+### HTML
 * `GET / StaticPagesController#root`
 
-`**users**`
-   POST /api/users - sign up
+**users**
+   * `POST /api/users - sign up`
 
-`**session**`
-   POST /api/session - log in
-   DELETE /api/session - log out
+**session**
+   * `POST /api/session - log in`
+   * `DELETE /api/session - log out`
 
-`**products**`
-   GET /api/products - for the product search feature
-   GET /api/products/:id - returns a product listing
-   GET /api/products/search - search for product
+**products**
+   * `GET /api/products - for the product search feature`
+   * `GET /api/products/:id - returns a product listing`
+   * `GET /api/products/search - search for product`
 
 
 `**reviews**`

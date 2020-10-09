@@ -14,9 +14,9 @@
    * `GET /api/products/search - search for product`
 
 
-`**reviews**`
-   POST /api/reviews - submit a rating and leave a comment
-   DELETE /api/reviews/:id - delete a review left by the user
-   PATCH /api/reviews/:id - edit a review left by the user
+**reviews**
+   * `POST /api/reviews - submit a rating and leave a comment`
+   * `DELETE /api/reviews/:id - delete a review left by the user`
+   * `PATCH /api/reviews/:id - edit a review left by the user`
   
   

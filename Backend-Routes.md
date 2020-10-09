@@ -1,4 +1,6 @@
-```js
+# HTML
+* `GET / StaticPagesController#root`
+
 `**users**`
    POST /api/users - sign up
 

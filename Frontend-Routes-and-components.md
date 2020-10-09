@@ -2,6 +2,7 @@
 
 * /
    * ProductIndex
+      * ProductIndexItem
 
 * /login
    * SessionForm

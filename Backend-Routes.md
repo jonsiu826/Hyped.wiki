@@ -4,17 +4,17 @@
 **`users`**
    * `POST /api/users - sign up`
 
-**session**
+**`session`**
    * `POST /api/session - log in`
    * `DELETE /api/session - log out`
 
-**products**
+**`products`**
    * `GET /api/products - for the product search feature`
    * `GET /api/products/:id - returns a product listing`
    * `GET /api/products/search - search for product`
 
 
-**reviews**
+**`reviews`**
    * `POST /api/reviews - submit a rating and leave a comment`
    * `DELETE /api/reviews/:id - delete a review left by the user`
    * `PATCH /api/reviews/:id - edit a review left by the user`

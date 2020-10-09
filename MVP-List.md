@@ -6,7 +6,7 @@ My fullstack project will be a clone of Goat. It will be a website for streetwea
    * Users can sign up, sign in, log out
    * Users can use a demo login to try the site
    * Users can't use certain features without logging in (adding to shopping cart)
-### 2. Products Tab **(10/16/20, 3 days)**
+### 2. Products Tab **(10/17/20, 3 days)**
    * Users will be greeted with the newest and most popular releases of clothing/shoes
    * Products will be clickable and user will be redirected to the specific clothing page with description
 ### 3. Reviews Tab **(10/20/20, 2 days)**

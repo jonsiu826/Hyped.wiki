@@ -9,13 +9,14 @@ session
 products
    GET /api/products - for the product search feature
    GET /api/products/:id - returns a product listing
+   GET /api/products/search - search for product
+
 
 reviews
-   POST /api/products/:product_id/reviews - submit a rating and leave a comment
-   DELETE /api/products/:product_id/reviews/:id - delete a review left by the user
-   PATCH /api/products/:product_id/reviews/:id - edit a review left by the user
-   GET /api/products/:product_id/reviews - retrieves - get reviews for a specific product 
-
+   POST /api/reviews - submit a rating and leave a comment
+   DELETE /api/reviews/:id - delete a review left by the user
+   PATCH /api/reviews/:id - edit a review left by the user
+  
 tags 
    GET /api/products/tags/{tags.category} - returns products for selected tags
 

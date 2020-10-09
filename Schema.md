@@ -51,10 +51,7 @@
 | column name   | data type |          details          |
 |---------------|-----------|:-------------------------:|
 | `id`          | integer   | not null, indexed, unique |
-| `brand`       | string    | not null                  |
-| `category`    | string    | not null                  |
-| `silhouette`  | string    | not null                  |
-| `main_color`  | string    | not null                  |
+| `name`        | string    | not null                  |
 | `create_at`   | datetime  | not null                  |
 | `update_at`   | datetime  | not null                  |
 

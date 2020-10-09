@@ -61,17 +61,11 @@ entities: {
     tags: {
       30: {
         id: 30,
-        category: "Life Style",
-        silhouette: "Air Jordan 1",
-        main_color: "black",
-        brand: "Air Jordan",
+        category: "Multi-Color",
       },
       21: {
         id: 21,
-        category: "Life Style",
-        silhouette: "Air Jordan 13",
-        main_color: "multi-color",
-        brand: "Air Jordan",
+        category: "Air Jordan",
       },
     }
    taggings: {

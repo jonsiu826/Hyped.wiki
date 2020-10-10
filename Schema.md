@@ -8,9 +8,9 @@
 | `created_at`        | datetime    | not null                   |   
 | `updated_at`        | datetime    | not null                   | 
 
-* `index on username, unique: true`
-* `index on email, unique: true`
-* `index on session_token, unique: true`
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 
 # `products`
@@ -30,7 +30,7 @@
 | `create_at`         | datetime    | not null                    |
 | `update_at`         | datetime    | not null                    |
 
-* `index on name, unique: true`
+* index on `name, unique: true`
 
 # `reviews`
 | column name   | data type |          details          |
@@ -43,9 +43,9 @@
 | `create_at`   | datetime  | not null                  |
 | `update_at`   | datetime  | not null                  |
 
-* `user_id references users`
-* `product_id references products`
-* `index on [:user_id, :product_id], unique: true`
+* `user_id` references `users`
+* `product_id` references `products`
+* index on `[:user_id, :product_id], unique: true`
 
 # `tags`
 | column name   | data type |          details          |
@@ -64,6 +64,6 @@
 | `create_at`   | datetime  | not null                  |
 | `update_at`   | datetime  | not null                  | 
 
-* `tag_id references users`
-* `product_id references products`
-* `index on [:tag_id, :product_id], unique: true`
+* `tag_id` references `users`
+* `product_id` references `products`
+* index on `[:tag_id, :product_id], unique: true`

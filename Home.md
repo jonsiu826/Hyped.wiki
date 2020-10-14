@@ -2,7 +2,7 @@ Welcome to the fullstack_project wiki!
 
 ## FullStack Design Documents
 
-[Fullstack Live](https://github.com/jonsiu826/fullstack_project/wiki)
+[Hyped Live](https://github.com/jonsiu826/fullstack_project/wiki)
 
 * [MVP List](https://github.com/jonsiu826/fullstack_project/wiki/MVP-List)
 * [Schema](https://github.com/jonsiu826/fullstack_project/wiki/Schema)

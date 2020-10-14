@@ -1,4 +1,4 @@
-Welcome to the fullstack_project wiki!
+Welcome to Hyped wiki!
 
 ## FullStack Design Documents
 

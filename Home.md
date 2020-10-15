@@ -2,7 +2,7 @@ Welcome to Hyped wiki!
 
 ## FullStack Design Documents
 
-[Hyped Live](https://github.com/jonsiu826/fullstack_project/wiki)
+[Hyped Live](https://hyped-fullstack.herokuapp.com/#/)
 
 * [MVP List](https://github.com/jonsiu826/fullstack_project/wiki/MVP-List)
 * [Schema](https://github.com/jonsiu826/fullstack_project/wiki/Schema)

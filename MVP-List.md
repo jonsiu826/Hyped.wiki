@@ -21,7 +21,6 @@ My fullstack project will be a clone of Goat. It will be a website for streetwea
    * Users will be able to search for clothings and shoes by name 
 ### 5. Tags **(10/22/20, 2 days)**
    * Users will be able to select a specific tag that will render all products that match that selected tag
-   * Tags will include brand, silhouette, and main_color
    
 ### 6. Production README (10/22/2020, 0.5days)
 ### 7. Hosting on Heroku (10/23/2020, 0.5days)
